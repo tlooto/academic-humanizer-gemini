@@ -19,13 +19,13 @@ from papers in English, Korean, Japanese, Spanish, French or Russian.
 Gemini CLI:
 
 ```bash
-gemini extensions install https://github.com/CODECRAIN-LLC/academic-humanizer-gemini
+gemini extensions install https://github.com/tlooto/academic-humanizer-gemini
 ```
 
 Antigravity CLI:
 
 ```bash
-agy plugin install https://github.com/CODECRAIN-LLC/academic-humanizer-gemini
+agy plugin install https://github.com/tlooto/academic-humanizer-gemini
 ```
 
 The extension adds the Academic Humanizer MCP server (`https://academichumanizer.ai/mcp`, Streamable HTTP) and a short
